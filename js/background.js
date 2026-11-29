@@ -584,20 +584,26 @@ chrome.runtime.onMessage.addListener(function (Message, sender, sendResponse) {
         chrome.tabs.query({ url: G.ffmpegConfig.url + "*" }, function (tabs) {
             if (chrome.runtime.lastError || !tabs.length) {
                 chrome.tabs.create({ url: G.ffmpegConfig.url, active: Message.active ?? true }, function (tab) {
-                    if (chrome.runtime.lastError) { return; }
+                    if (chrome.runtime.lastError) {
+                        sendResponse("error");
+                        return;
+                    }
                     G.ffmpegConfig.tab = tab.id;
                     G.ffmpegConfig.cacheData.push(data);
+                    sendResponse("ok");
                 });
-                return true;
+                return;
             }
             if (tabs[0].status == "complete") {
-                chrome.tabs.sendMessage(tabs[0].id, data);
+                chrome.tabs.sendMessage(tabs[0].id, data, function () {
+                    sendResponse(chrome.runtime.lastError ? "error" : "ok");
+                });
             } else {
                 G.ffmpegConfig.tab = tabs[0].id;
                 G.ffmpegConfig.cacheData.push(data);
+                sendResponse("ok");
             }
         });
-        sendResponse("ok");
         return true;
     }
     // 发送数据到本地
