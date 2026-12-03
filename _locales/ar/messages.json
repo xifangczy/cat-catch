@@ -1,0 +1,1095 @@
+{
+  "catCatch": {
+    "message": "cat-catch"
+  },
+  "description": {
+    "message": "أداة لاكتشاف وسائط الويب"
+  },
+  "confirm": {
+    "message": "تأكيد"
+  },
+  "currentPage": {
+    "message": "الصفحة الحالية"
+  },
+  "otherPage": {
+    "message": "صفحة أخرى"
+  },
+  "otherFeatures": {
+    "message": "ميزات أخرى"
+  },
+  "mediaControl": {
+    "message": "التحكم في الوسائط"
+  },
+  "loadingData": {
+    "message": "جارٍ تحميل البيانات..."
+  },
+  "selectWebpage": {
+    "message": "صفحة الويب:"
+  },
+  "selectMedia": {
+    "message": "الوسائط:"
+  },
+  "noMediaDetected": {
+    "message": "لم يتم اكتشاف أي صفحات ويب تحتوي على وسائط"
+  },
+  "noControllableMediaDetected": {
+    "message": "لم يتم اكتشاف وسائط يمكن التحكم فيها"
+  },
+  "multiplier": {
+    "message": "المضاعف:"
+  },
+  "speedPlayback": {
+    "message": "سرعة التشغيل"
+  },
+  "play": {
+    "message": "تشغيل"
+  },
+  "normalPlay": {
+    "message": "تشغيل عادي"
+  },
+  "pictureInPicture": {
+    "message": "صورة داخل صورة"
+  },
+  "fullscreen": {
+    "message": "ملء الشاشة"
+  },
+  "screenshot": {
+    "message": "لقطة شاشة"
+  },
+  "loop": {
+    "message": "تكرار"
+  },
+  "mute": {
+    "message": "كتم الصوت"
+  },
+  "volume": {
+    "message": "مستوى الصوت"
+  },
+  "functionEntry": {
+    "message": "الأدوات"
+  },
+  "downloader": {
+    "message": "أداة التنزيل"
+  },
+  "parser": {
+    "message": "المحلل"
+  },
+  "m3u8Parser": {
+    "message": "محلل M3U8"
+  },
+  "mpdParser": {
+    "message": "محلل MPD"
+  },
+  "jsonFormatter": {
+    "message": "منسّق JSON"
+  },
+  "expandAll": {
+    "message": "توسيع الكل"
+  },
+  "expandPlayable": {
+    "message": "توسيع القابل للتشغيل"
+  },
+  "expandSelected": {
+    "message": "توسيع المحدد"
+  },
+  "collapseAll": {
+    "message": "طي الكل"
+  },
+  "videoRecording": {
+    "message": "تسجيل الفيديو"
+  },
+  "closeRecording": {
+    "message": "إغلاق التسجيل"
+  },
+  "recordWebRTC": {
+    "message": "تسجيل WebRTC"
+  },
+  "screenCapture": {
+    "message": "التقاط الشاشة"
+  },
+  "simulateMobile": {
+    "message": "محاكاة الجوال"
+  },
+  "autoDownload": {
+    "message": "تنزيل تلقائي"
+  },
+  "onlineMerge": {
+    "message": "دمج"
+  },
+  "download": {
+    "message": "تنزيل"
+  },
+  "copy": {
+    "message": "نسخ"
+  },
+  "selectAll": {
+    "message": "تحديد الكل"
+  },
+  "invertSelection": {
+    "message": "عكس التحديد"
+  },
+  "filter": {
+    "message": "تصفية"
+  },
+  "clear": {
+    "message": "مسح"
+  },
+  "deepSearch": {
+    "message": "البحث العميق"
+  },
+  "umpDecode": {
+    "message": "فك ترميز تدفقات وسائط YouTube (UMP)"
+  },
+  "umpProgress": {
+    "message": "المقاطع المستلمة: $received$ من $total$؛ تزداد مع استمرار التشغيل",
+    "placeholders": {
+      "received": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "closeSearch": {
+    "message": "إغلاق البحث"
+  },
+  "cacheCapture": {
+    "message": "التقاط"
+  },
+  "closeCapture": {
+    "message": "إغلاق الالتقاط"
+  },
+  "moreFeatures": {
+    "message": "المزيد"
+  },
+  "pause": {
+    "message": "إيقاف مؤقت"
+  },
+  "settings": {
+    "message": "الإعدادات"
+  },
+  "closeSimulation": {
+    "message": "إغلاق المحاكاة"
+  },
+  "closeDownload": {
+    "message": "إغلاق التنزيل"
+  },
+  "enable": {
+    "message": "تفعيل"
+  },
+  "disable": {
+    "message": "تعطيل"
+  },
+  "noData": {
+    "message": "لا توجد نتائج"
+  },
+  "regularFilterPlaceholder": {
+    "message": "صفِّ روابط الموارد باستخدام تعبير نمطي. اضغط Enter للتطبيق."
+  },
+  "option": {
+    "message": "خيار"
+  },
+  "titleOption": {
+    "message": "خيارات cat-catch"
+  },
+  "titleDownload": {
+    "message": "تنزيل cat-catch"
+  },
+  "titleM3U8": {
+    "message": "محلل M3U8 من cat-catch"
+  },
+  "titleJson": {
+    "message": "منسّق JSON من cat-catch"
+  },
+  "titledash": {
+    "message": "محلل DASH من cat-catch"
+  },
+  "suffix": {
+    "message": "اللاحقة"
+  },
+  "suffixTip": {
+    "message": "أدخل لاحقة بدون «.». أدخل 0 لتعطيل التصفية حسب الحجم."
+  },
+  "extensionName": {
+    "message": "امتداد الملف"
+  },
+  "filterSize": {
+    "message": "تصفية الحجم"
+  },
+  "delete": {
+    "message": "حذف"
+  },
+  "addSuffix": {
+    "message": "إضافة لاحقة"
+  },
+  "extension": {
+    "message": "الإضافة"
+  },
+  "disableAll": {
+    "message": "تعطيل الكل"
+  },
+  "enableAll": {
+    "message": "تفعيل الكل"
+  },
+  "type": {
+    "message": "النوع"
+  },
+  "addType": {
+    "message": "إضافة نوع"
+  },
+  "typeTip": {
+    "message": "أدخل Content-Type صالحًا. أدخل 0 لتعطيل التصفية حسب الحجم."
+  },
+  "addTypeError": {
+    "message": "تنسيق نوع الالتقاط غير صالح. يرجى التحقق من الإدخال."
+  },
+  "regexMatch": {
+    "message": "مطابقة تعبير نمطي"
+  },
+  "blockResource": {
+    "message": "حجب مورد"
+  },
+  "alert": {
+    "message": "تنبيه"
+  },
+  "regexExpression": {
+    "message": "التعبير النمطي"
+  },
+  "addRegex": {
+    "message": "إضافة تعبير نمطي"
+  },
+  "regexTest": {
+    "message": "اختبار التعبير النمطي"
+  },
+  "regex": {
+    "message": "تعبير نمطي"
+  },
+  "flag": {
+    "message": "العلامة"
+  },
+  "result": {
+    "message": "النتيجة"
+  },
+  "match": {
+    "message": "مطابقة"
+  },
+  "noMatch": {
+    "message": "لا يوجد تطابق"
+  },
+  "blockResourceTip": {
+    "message": "احجب الموارد التي لا تريد ظهورها"
+  },
+  "flagTip": {
+    "message": "i: تجاهل حالة الأحرف، g: البحث في كامل النص. يمكن تركه فارغًا"
+  },
+  "regexSuffixTip": {
+    "message": "تعيين لاحقة للرابط الناتج. يمكن تركه فارغًا وسيتم اكتشاف امتداد الملف تلقائيًا (كثير من الملفات بلا لاحقة)"
+  },
+  "regexTip": {
+    "message": "التعبيرات النمطية تستهلك موارد كثيرة. استخدمها عند الضرورة فقط."
+  },
+  "copyTip": {
+    "message": "خصّص المحتوى المنسوخ إلى الحافظة لاستخدامه مع تطبيقات خارجية."
+  },
+  "replaceKeywordList": {
+    "message": "استبدال قائمة الكلمات المفتاحية"
+  },
+  "otherFiles": {
+    "message": "ملفات أخرى"
+  },
+  "resetCopySettings": {
+    "message": "إعادة تعيين إعدادات النسخ"
+  },
+  "autoSetRefererCookieParams": {
+    "message": "تعيين معاملات Referer وCookie تلقائيًا"
+  },
+  "secretKey": {
+    "message": "المفتاح السري"
+  },
+  "address": {
+    "message": "العنوان"
+  },
+  "documentation": {
+    "message": "الوثائق"
+  },
+  "aria2Tip": {
+    "message": "أداة تنزيل ممتازة. راجع الوثائق لمعرفة طريقة الاستخدام."
+  },
+  "m3u8DLTips": {
+    "message": "أداة خارجية ممتازة لتنزيل تدفقات M3U8 وMPD. راجع الوثائق لمعرفة طريقة الاستخدام."
+  },
+  "invoke": {
+    "message": "استدعاء"
+  },
+  "parameter": {
+    "message": "المعامل"
+  },
+  "parameterSetting": {
+    "message": "إعدادات المعاملات"
+  },
+  "test": {
+    "message": "اختبار"
+  },
+  "replaceTags": {
+    "message": "استبدال الوسوم"
+  },
+  "customSaveFileName": {
+    "message": "اسم ملف الحفظ المخصص"
+  },
+  "userAgentTip": {
+    "message": "يُستخدم افتراضيًا User-Agent الخاص بالمتصفح الحالي."
+  },
+  "alwaysDisableCatCatcher": {
+    "message": "عدم تفعيل أداة تنزيل cat-catch أبدًا"
+  },
+  "autoClosePageAfterDownload": {
+    "message": "إغلاق الصفحة تلقائيًا بعد التنزيل"
+  },
+  "openDownloaderPageInBackground": {
+    "message": "فتح صفحة أداة التنزيل في الخلفية"
+  },
+  "downloaderTip": {
+    "message": "إذا فشل تنزيل المورد، فسيتم تفعيل أداة التنزيل تلقائيًا للمحاولة مرة أخرى."
+  },
+  "autoDownM3u8Tip": {
+    "message": "عند النقر على «تنزيل» يتم الدمج والتنزيل فورًا باستخدام محلل M3U8."
+  },
+  "otherSettings": {
+    "message": "إعدادات أخرى"
+  },
+  "resetOtherSettings": {
+    "message": "إعادة تعيين الإعدادات الأخرى"
+  },
+  "previewMode": {
+    "message": "استخدام بروتوكول مخصص لفتح معاينات الفيديو في مشغل محلي."
+  },
+  "previewModePlaceholder": {
+    "message": "اتركه فارغًا للتعطيل. افتراضيًا تُفتح المعاينة في نافذة منبثقة."
+  },
+  "preview": {
+    "message": "معاينة"
+  },
+  "customFilenameOption": {
+    "message": "استخدام اسم ملف مخصص عند الحفظ (الافتراضي هو عنوان صفحة الويب)"
+  },
+  "saveAsOption": {
+    "message": "اختيار مجلد الحفظ بعد التنزيل"
+  },
+  "iconOption": {
+    "message": "إظهار أيقونة الموقع"
+  },
+  "clearOption": {
+    "message": "مسح البيانات الملتقطة عند تحديث الصفحة أو الانتقال منها"
+  },
+  "doNotClear": {
+    "message": "عدم المسح"
+  },
+  "normalClear": {
+    "message": "مسح عادي"
+  },
+  "moreFrequent": {
+    "message": "مسح أكثر تكرارًا"
+  },
+  "dopreview": {
+    "message": "معاينة"
+  },
+  "dopopup": {
+    "message": "منبثقة"
+  },
+  "winpreview": {
+    "message": "معاينة في نافذة"
+  },
+  "winpopup": {
+    "message": "نافذة منبثقة"
+  },
+  "excludeDuplicateResources": {
+    "message": "استبعاد الموارد المكررة (كثرة الموارد تستهلك الكثير من المعالج)"
+  },
+  "customCSS": {
+    "message": "CSS مخصص"
+  },
+  "MQTT": {
+    "message": "MQTT"
+  },
+  "mqttBroker": {
+    "message": "عنوان الوسيط"
+  },
+  "mqttPath": {
+    "message": "المسار"
+  },
+  "mqttProtocol": {
+    "message": "البروتوكول"
+  },
+  "mqttClientId": {
+    "message": "معرّف العميل"
+  },
+  "mqttTitleLength": {
+    "message": "الحد الأقصى لطول العنوان"
+  },
+  "mqttUsername": {
+    "message": "اسم المستخدم"
+  },
+  "mqttPassword": {
+    "message": "كلمة المرور"
+  },
+  "mqttTopic": {
+    "message": "الموضوع"
+  },
+  "mqttQos": {
+    "message": "مستوى QoS"
+  },
+  "mqttQos0": {
+    "message": "0 (مرة واحدة كحد أقصى)"
+  },
+  "mqttQos1": {
+    "message": "1 (مرة واحدة على الأقل)"
+  },
+  "mqttQos2": {
+    "message": "2 (مرة واحدة بالضبط)"
+  },
+  "mqttDataFormat": {
+    "message": "تنسيق البيانات"
+  },
+  "mqttDataFormatHelp": {
+    "message": "{\"url\": \"$${url}\", \"title\": \"$${title}\", \"type\": \"$${type}\", \"ext\": \"$${ext}\", \"timestamp\": \"$${timestamp}\"}"
+  },
+  "mqttDataFormatVars": {
+    "message": "المتغيرات المتاحة"
+  },
+  "mqttDataFormatDefault": {
+    "message": "اتركه فارغًا لاستخدام تنسيق JSON الافتراضي"
+  },
+  "mqttProtocolWss": {
+    "message": "WSS (آمن)"
+  },
+  "mqttProtocolWs": {
+    "message": "WS (غير آمن)"
+  },
+  "mqttTitleLengthHelp": {
+    "message": "الحد الأقصى لطول العنوان المُرسل في رسائل MQTT"
+  },
+  "mqttBrokerHelp": {
+    "message": "اسم المضيف أو عنوان IP لوسيط MQTT"
+  },
+  "mqttPathHelp": {
+    "message": "مسار WebSocket (عادةً /mqtt أو /ws)"
+  },
+  "mqttClientIdHelp": {
+    "message": "معرّف فريد للعميل لهذا الاتصال"
+  },
+  "mqttTopicHelp": {
+    "message": "موضوع MQTT الذي تُنشر إليه الرسائل"
+  },
+  "mqttQosHelp": {
+    "message": "مستوى جودة الخدمة (0=مرة واحدة كحد أقصى، 1=مرة واحدة على الأقل، 2=مرة واحدة بالضبط)"
+  },
+  "mqttCredentialsHelp": {
+    "message": "اترك اسم المستخدم/كلمة المرور فارغين إذا لم تكن مطلوبة"
+  },
+  "operation": {
+    "message": "العمليات"
+  },
+  "exportSettings": {
+    "message": "تصدير الإعدادات"
+  },
+  "importConfiguration": {
+    "message": "استيراد الإعدادات"
+  },
+  "clearCapturedData": {
+    "message": "مسح البيانات الملتقطة"
+  },
+  "resetSettings": {
+    "message": "إعادة تعيين الإعدادات"
+  },
+  "resetAllSettings": {
+    "message": "إعادة تعيين كل الإعدادات"
+  },
+  "restartExtension": {
+    "message": "إعادة تشغيل الإضافة"
+  },
+  "about": {
+    "message": "حول"
+  },
+  "confirmReset": {
+    "message": "هل أنت متأكد أنك تريد إعادة التعيين؟"
+  },
+  "invokeProtocolTemplate": {
+    "message": "قالب بروتوكول الاستدعاء"
+  },
+  "customVLCProtocol": {
+    "message": "بروتوكول VLC مخصص"
+  },
+  "systemShare": {
+    "message": "مشاركة عبر النظام"
+  },
+  "default": {
+    "message": "افتراضي"
+  },
+  "goBack": {
+    "message": "رجوع"
+  },
+  "openDir": {
+    "message": "فتح المجلد"
+  },
+  "downloadDir": {
+    "message": "مجلد التنزيلات"
+  },
+  "sendFfmpeg": {
+    "message": "إرسال إلى Online FFmpeg"
+  },
+  "autoCloserDownload": {
+    "message": "إغلاق الصفحة تلقائيًا بعد التنزيل"
+  },
+  "openInBgDownload": {
+    "message": "فتح صفحة أداة التنزيل في الخلفية"
+  },
+  "m3u8Placeholder": {
+    "message": "أدخل رابط M3U8 أو محتوى M3U8 أو قائمة مقاطع أو وسم $${range}"
+  },
+  "m3u8Url": {
+    "message": "رابط M3U8"
+  },
+  "nextLevel": {
+    "message": "المستوى التالي"
+  },
+  "nextLevelTip": {
+    "message": "يحتوي ملف M3U8 هذا على عدة ملفات M3U8 متداخلة."
+  },
+  "multipleAudios": {
+    "message": "مسارات الصوت"
+  },
+  "multipleAudiosTip": {
+    "message": "يحتوي ملف M3U8 هذا على عدة مسارات صوت."
+  },
+  "multipleSubtitles": {
+    "message": "مسارات الترجمة"
+  },
+  "multipleSubtitlesTip": {
+    "message": "يحتوي ملف M3U8 هذا على عدة مسارات ترجمة."
+  },
+  "possibleKey": {
+    "message": "تم العثور على مفتاح محتمل"
+  },
+  "loading": {
+    "message": "جارٍ التحميل..."
+  },
+  "waitDownload": {
+    "message": "في انتظار التنزيل..."
+  },
+  "downloadSegmentList": {
+    "message": "قائمة التنزيل"
+  },
+  "originalM3u8": {
+    "message": "M3U8 الأصلي"
+  },
+  "localM3u8": {
+    "message": "M3U8 المحلي"
+  },
+  "segmentList": {
+    "message": "المقاطع"
+  },
+  "downloadProgress": {
+    "message": "تقدم التنزيل"
+  },
+  "getParameters": {
+    "message": "معاملات الاستعلام"
+  },
+  "restoreGetParameters": {
+    "message": "استعادة معاملات الاستعلام"
+  },
+  "requestHeaders": {
+    "message": "ترويسات الطلب"
+  },
+  "setRequestHeaders": {
+    "message": "تعيين ترويسات الطلب."
+  },
+  "invokeM3u8DL": {
+    "message": "استدعاء M3U8DL"
+  },
+  "copyCommand": {
+    "message": "نسخ الأمر"
+  },
+  "previewCommand": {
+    "message": "معاينة الأمر"
+  },
+  "addSettingParameters": {
+    "message": "إضافة المعاملات المهيأة"
+  },
+  "customKeyPlaceholder": {
+    "message": "أدخل مفتاحًا مخصصًا بصيغة سادس عشرية أو Base64، أو أدخل رابط المفتاح."
+  },
+  "uploadKey": {
+    "message": "رفع مفتاح"
+  },
+  "downloadThreads": {
+    "message": "عدد الخيوط"
+  },
+  "ffmpegTranscoding": {
+    "message": "تحويل عبر FFmpeg"
+  },
+  "mp4Format": {
+    "message": "MP4"
+  },
+  "downloadWhileSaving": {
+    "message": "تنزيل تدفقي"
+  },
+  "audioOnly": {
+    "message": "صوت فقط"
+  },
+  "saveAs": {
+    "message": "حفظ باسم"
+  },
+  "skipDecryption": {
+    "message": "تخطي فك التشفير"
+  },
+  "newDownloader": {
+    "message": "أداة تنزيل جديدة"
+  },
+  "downloadRange": {
+    "message": "نطاق التنزيل"
+  },
+  "recordLive": {
+    "message": "تسجيل"
+  },
+  "mergeDownloads": {
+    "message": "دمج وتنزيل"
+  },
+  "redownloadFailedItems": {
+    "message": "إعادة تنزيل العناصر الفاشلة"
+  },
+  "downloadExistingData": {
+    "message": "تنزيل البيانات الموجودة"
+  },
+  "stopDownload": {
+    "message": "إيقاف التنزيل"
+  },
+  "start": {
+    "message": "بداية"
+  },
+  "end": {
+    "message": "نهاية"
+  },
+  "resolution": {
+    "message": "الدقة"
+  },
+  "duration": {
+    "message": "المدة"
+  },
+  "bitrate": {
+    "message": "معدل البت"
+  },
+  "ADTSerror": {
+    "message": "تعذر العثور على ترويسة ADTS. قد يكون المورد مشفرًا بخوارزمية AES-128-ECB والتي لا يدعم فك تشفيرها حاليًا. يرجى استخدام برنامج دمج من طرف خارجي."
+  },
+  "m3u8Error": {
+    "message": "فشل تحليل ملف M3U8 أو تشغيله. راجع وحدة التحكم للتفاصيل."
+  },
+  "noAudio": {
+    "message": "بدون صوت"
+  },
+  "noVideo": {
+    "message": "بدون فيديو"
+  },
+  "hevcTip": {
+    "message": "مقاطع HEVC/H.265 مدعومة فقط عبر التحويل باستخدام Online FFmpeg."
+  },
+  "hevcPreviewTip": {
+    "message": "ملفات الأجزاء المشفرة بـ HEVC/H.265 غير مدعومة في المعاينة."
+  },
+  "m3u8Info": {
+    "message": "عدد الملفات: $num$؛ المدة: $time$.",
+    "placeholders": {
+      "num": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "encryptedHLS": {
+    "message": "HLS مشفر"
+  },
+  "encryptedSAMPLE": {
+    "message": "لا يمكن حاليًا التعامل مع الموارد المشفرة بـ SAMPLE-AES-CTR."
+  },
+  "liveHLS": {
+    "message": "HLS مباشر"
+  },
+  "keyAddress": {
+    "message": "عنوان المفتاح"
+  },
+  "key": {
+    "message": "المفتاح"
+  },
+  "encryptionAlgorithm": {
+    "message": "طريقة التشفير"
+  },
+  "keyDownloadFailed": {
+    "message": "فشل تنزيل المفتاح"
+  },
+  "savePrompt": {
+    "message": "تم الحفظ على القرص. راجع تنزيلات متصفحك."
+  },
+  "close": {
+    "message": "إغلاق"
+  },
+  "blobM3u8DLError": {
+    "message": "لا يمكن لـ M3U8DL تنزيل روابط Blob."
+  },
+  "M3U8DLparameterLong": {
+    "message": "المعاملات طويلة جدًا. انسخها إلى M3U8DL يدويًا."
+  },
+  "runningCannotChangeSettings": {
+    "message": "لا يمكن تغيير الإعدادات أثناء التشغيل"
+  },
+  "streamSaverTip": {
+    "message": "التنزيل التدفقي لا يدعم التحويل عبر Online FFmpeg ولا إعادة محاولة المقاطع الفاشلة ولا «حفظ باسم»."
+  },
+  "stopRecording": {
+    "message": "إيقاف التسجيل"
+  },
+  "waitingForLiveData": {
+    "message": "في انتظار البيانات المباشرة"
+  },
+  "sNumError": {
+    "message": "خطأ في الرقم التسلسلي"
+  },
+  "startGTend": {
+    "message": "لا يمكن أن يكون رقم البداية أكبر من رقم النهاية"
+  },
+  "sNumMax": {
+    "message": "لا يمكن أن يتجاوز الرقم التسلسلي $num$",
+    "placeholders": {
+      "num": {
+        "content": "$1"
+      }
+    }
+  },
+  "incorrectKey": {
+    "message": "مفتاح غير صحيح"
+  },
+  "addParameters": {
+    "message": "إضافة معاملات"
+  },
+  "decryptionError": {
+    "message": "خطأ في فك التشفير"
+  },
+  "downloadFailed": {
+    "message": "فشل التنزيل"
+  },
+  "retryDownload": {
+    "message": "إعادة محاولة التنزيل"
+  },
+  "recordingDuration": {
+    "message": "مدة التسجيل"
+  },
+  "downloaded": {
+    "message": "تم التنزيل"
+  },
+  "downloadedVideoLength": {
+    "message": "مدة الفيديو الذي تم تنزيله"
+  },
+  "downloadComplete": {
+    "message": "اكتمل التنزيل"
+  },
+  "retryingDownload": {
+    "message": "تجري إعادة محاولة التنزيل"
+  },
+  "merging": {
+    "message": "جارٍ الدمج"
+  },
+  "fileTooLarge": {
+    "message": "حجم الملف أكبر من $size$ ولا يمكن لـ Online FFmpeg معالجته. سيتم تنزيل الملف المدموج بدلًا من ذلك؛ يرجى الانتظار فقد يستغرق ذلك بعض الوقت.",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileTooLargeStream": {
+    "message": "حجم الملف أكبر من $size$. هل تريد تفعيل التنزيل التدفقي؟",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "formatConversionError": {
+    "message": "فشل تحويل الصيغة. عطّل التحويل إلى MP4 وأعد التنزيل."
+  },
+  "streamOnbeforeunload": {
+    "message": "هناك تنزيل تدفقي جارٍ. إغلاق هذه الصفحة سيوقف التنزيل."
+  },
+  "fileLoading": {
+    "message": "جارٍ تحميل الملف"
+  },
+  "expandAllNodes": {
+    "message": "توسيع كل عُقد JSON"
+  },
+  "collapseAllNodes": {
+    "message": "طي كل عُقد JSON"
+  },
+  "fileRetrievalFailed": {
+    "message": "فشل استرجاع الملف"
+  },
+  "selectVideo": {
+    "message": "اختيار فيديو"
+  },
+  "extractSlices": {
+    "message": "استخراج المقاطع"
+  },
+  "convertToM3U8": {
+    "message": "تحليل كـ M3U8"
+  },
+  "selectAudio": {
+    "message": "اختيار صوت"
+  },
+  "audio": {
+    "message": "صوت"
+  },
+  "video": {
+    "message": "فيديو"
+  },
+  "DRMerror": {
+    "message": "هذه الوسائط محمية بنظام DRM. يرجى استخدام أداة من طرف خارجي لتنزيلها."
+  },
+  "regexTitle": {
+    "message": "طابق تعبيرًا نمطيًا أو عُثر عليه عبر البحث العميق"
+  },
+  "downloadWithRequestHeader": {
+    "message": "تنزيل باستخدام ترويسات طلب مخصصة"
+  },
+  "m3u8Playlist": {
+    "message": "قائمة تشغيل M3U8"
+  },
+  "copiedToClipboard": {
+    "message": "تم النسخ إلى الحافظة"
+  },
+  "hasSent": {
+    "message": "تم الإرسال"
+  },
+  "sendFailed": {
+    "message": "فشل الإرسال"
+  },
+  "confirmDownload": {
+    "message": "تنزيل كل الملفات ($num$)؟",
+    "placeholders": {
+      "num": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmLoading": {
+    "message": "إجمالي الموارد: $num$. هل تريد إلغاء التحميل؟",
+    "placeholders": {
+      "num": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForMedia": {
+    "message": "في انتظار استلام ملفات الوسائط... يرجى عدم إغلاق هذه الصفحة."
+  },
+  "exit": {
+    "message": "خروج"
+  },
+  "unknownSize": {
+    "message": "حجم غير معروف"
+  },
+  "saving": {
+    "message": "جارٍ الحفظ"
+  },
+  "saveFailed": {
+    "message": "فشل الحفظ"
+  },
+  "badgeNumber": {
+    "message": "إظهار العدد على شارة الإضافة"
+  },
+  "viewSlices": {
+    "message": "عرض كل المقاطع وتقدم التنزيل"
+  },
+  "send2local": {
+    "message": "إرسال البيانات"
+  },
+  "send2MQTT": {
+    "message": "إرسال إلى MQTT"
+  },
+  "sendingToMQTT": {
+    "message": "جارٍ الإرسال إلى خادم MQTT..."
+  },
+  "connectingToMQTT": {
+    "message": "جارٍ الاتصال بخادم MQTT..."
+  },
+  "sendingMessageToMQTT": {
+    "message": "جارٍ إرسال رسالة إلى خادم MQTT..."
+  },
+  "messageSentToMQTT": {
+    "message": "تم إرسال الرسالة إلى خادم MQTT"
+  },
+  "popup": {
+    "message": "منبثقة"
+  },
+  "defaultPopup": {
+    "message": "وضع النافذة المنبثقة الافتراضي"
+  },
+  "invokeApp": {
+    "message": "استدعاء تطبيق"
+  },
+  "onlineServiceAddress": {
+    "message": "عنوان الخدمة عبر الإنترنت"
+  },
+  "withinChina": {
+    "message": "البر الرئيسي الصيني"
+  },
+  "dataFetchFailed": {
+    "message": "فشل جلب البيانات"
+  },
+  "confirmParameters": {
+    "message": "تأكيد المعاملات"
+  },
+  "searchingForRealKey": {
+    "message": "جارٍ البحث عن المفتاح الحقيقي"
+  },
+  "verifying": {
+    "message": "جارٍ التحقق"
+  },
+  "realKeyNotFound": {
+    "message": "لم يتم العثور على المفتاح الحقيقي"
+  },
+  "blockUrl": {
+    "message": "حجب رابط"
+  },
+  "addUrl": {
+    "message": "إضافة رابط"
+  },
+  "wildcards": {
+    "message": "محارف البدل"
+  },
+  "blockUrlTips": {
+    "message": "يدعم محارف البدل * و ?"
+  },
+  "setWhiteList": {
+    "message": "إضافة إلى قائمة السماح"
+  },
+  "autoSend": {
+    "message": "إرسال تلقائي"
+  },
+  "manualSend": {
+    "message": "إرسال يدوي"
+  },
+  "requestMethod": {
+    "message": "طريقة الطلب"
+  },
+  "requestBody": {
+    "message": "متن الطلب"
+  },
+  "sort": {
+    "message": "فرز"
+  },
+  "asc": {
+    "message": "تصاعدي"
+  },
+  "desc": {
+    "message": "تنازلي"
+  },
+  "getTime": {
+    "message": "وقت الالتقاط"
+  },
+  "fileSize": {
+    "message": "حجم الملف"
+  },
+  "title": {
+    "message": "العنوان"
+  },
+  "noKeyIsRequired": {
+    "message": "لا يلزم أي مفتاح"
+  },
+  "estimateSize": {
+    "message": "الحجم التقديري"
+  },
+  "retryCount": {
+    "message": "عدد مرات إعادة المحاولة"
+  },
+  "useSidePanel": {
+    "message": "استخدام اللوحة الجانبية"
+  },
+  "Script": {
+    "message": "سكربت"
+  },
+  "alwaysSearch": {
+    "message": "تفعيل البحث العميق دائمًا"
+  },
+  "sideurlprotocol": {
+    "message": "بروتوكول رابط m3u8dl"
+  },
+  "deleteDuplicateFilenames": {
+    "message": "إزالة أسماء الملفات المكررة"
+  },
+  "alertimport": {
+    "message": "اكتمل الاستيراد"
+  },
+  "isBlockedSite": {
+    "message": "هذا الموقع يتطلب تعطيل الإضافة"
+  },
+  "onlineFFmpeg": {
+    "message": "Online FFmpeg"
+  },
+  "ffmpegIsNotReady": {
+    "message": "Online FFmpeg غير جاهز. يرجى المحاولة لاحقًا."
+  },
+  "iframeFFmpeg": {
+    "message": "تضمين Online FFmpeg داخل إطار iframe"
+  },
+  "send2localTips": {
+    "message": "هل تريد دمج البيانات قبل الإرسال؟ انقر «موافق» للدمج أو «إلغاء» للإرسال كلٌّ على حدة."
+  },
+  "removeFailedPreviewFiles": {
+    "message": "إزالة الملفات التي لا يمكن معاينتها"
+  },
+  "save": {
+    "message": "حفظ"
+  },
+  "contextMenus": {
+    "message": "قائمة النقر بزر الفأرة الأيمن"
+  },
+  "dataPreprocessing": {
+    "message": "معالجة مسبقة للبيانات"
+  },
+  "reverse": {
+    "message": "عكس الترتيب"
+  },
+  "hideDownloadedSegments": {
+    "message": "إخفاء المقاطع التي تم تنزيلها"
+  },
+  "showGroup": {
+    "message": "عرض المجموعة"
+  },
+  "groupTime": {
+    "message": "تجميع حسب الوقت"
+  },
+  "fileName": {
+    "message": "اسم الملف"
+  },
+  "videoFloat": {
+    "message": "إظهار لوحة تنزيل بجانب الفيديوهات"
+  },
+  "videoFloatOther": {
+    "message": "موارد أخرى في هذه الصفحة"
+  },
+  "videoFloatDownloadStarted": {
+    "message": "بدأ التنزيل"
+  },
+  "videoFloatLimit": {
+    "message": "الموارد المعروضة: $show$ من $total$",
+    "placeholders": {
+      "show": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}
