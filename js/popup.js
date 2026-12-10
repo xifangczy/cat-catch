@@ -42,12 +42,11 @@ let pageDOM = undefined;
 chrome.runtime.sendMessage(chrome.runtime.id, { Message: "HeartBeat" });
 // 清理冗余数据
 chrome.runtime.sendMessage(chrome.runtime.id, { Message: "clearRedundant" });
-// 监听下载 出现服务器拒绝错误 调用下载器
+// 监听下载 失败/假200 的兜底已移至 background.js(弹窗关闭也能生效), 这里只清理数据
 chrome.downloads.onChanged.addListener(function (item) {
   if (G.catDownload) { delete downData[item.id]; return; }
   const errorList = ["SERVER_BAD_CONTENT", "SERVER_UNAUTHORIZED", "SERVER_FORBIDDEN", "SERVER_UNREACHABLE", "SERVER_CROSS_ORIGIN_REDIRECT", "SERVER_FAILED", "NETWORK_FAILED"];
   if (item.error && errorList.includes(item.error.current) && downData[item.id]) {
-    catDownload(downData[item.id]);
     delete downData[item.id];
   }
 });
@@ -349,13 +348,11 @@ function AddMedia(data, currentTab = true) {
       openParser(data, { autoDown: true });
       return false;
     }
-    chrome.downloads.download({
-      url: data.url,
-      filename: data.downFileName,
-      saveAs: G.saveAs,
-      // 嗅探到的是 POST 请求 使用相同的方法下载
-      ...(data.method == "POST" ? { method: "POST" } : {})
-    }, function (id) { downData[id] = data; });
+    // PATCH: 直接走猫抓下载器 —— 不再用 chrome.downloads.download 原生试探。
+    // 原生下载遇到站点"假200"(返回 HTML 验证页)会先弹一个无用的 .html 下载框,
+    // saveAs 开启时更会连弹两个框; 下载器带 Referer/请求头走 XHR 重试, 可绕过反盗链。
+    // data 内含 method/requestHeaders 等原始请求信息, POST 逻辑天然保留。
+    catDownload(data);
     return false;
   });
   // 调用
@@ -610,11 +607,9 @@ $('#DownFile').click(function () {
 
     index++;
     setTimeout(function () {
-      chrome.downloads.download({
-        url: data.url,
-        filename: data.downFileName,
-        ...(data.method == "POST" ? { method: "POST" } : {})
-      }, function (id) { downData[id] = data; });
+      // PATCH: 批量下载同样直接走猫抓下载器(见 #download 处说明), 避免假200垃圾下载框
+      // G.downActive 已在上方置为 true, 下载器以后台标签页运行
+      catDownload(data);
     }, index * 100);
   };
 });
