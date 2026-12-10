@@ -348,24 +348,11 @@ function AddMedia(data, currentTab = true) {
       openParser(data, { autoDown: true });
       return false;
     }
-    // PATCH: 先走浏览器原生下载(快), 同时注册到后台
-    // 下载失败或下到 HTML/XML 假文件时, 由 background 自动改用猫抓下载器重试
-    chrome.downloads.download({
-      url: data.url,
-      filename: data.downFileName,
-      saveAs: G.saveAs,
-      // 嗅探到的是 POST 请求 使用相同的方法下载
-      ...(data.method == "POST" ? { method: "POST" } : {})
-    }, function (id) {
-      if (id) {
-        downData[id] = data;
-        chrome.storage.local.set({ ["bgDown_" + id]: {
-          requestId: data.requestId || "",
-          url: data.url,
-          pageUrl: data.webUrl || data.pageUrl || ""
-        } });
-      }
-    });
+    // PATCH: 直接走猫抓下载器 —— 不再用 chrome.downloads.download 原生试探。
+    // 原生下载遇到站点"假200"(返回 HTML 验证页)会先弹一个无用的 .html 下载框,
+    // saveAs 开启时更会连弹两个框; 下载器带 Referer/请求头走 XHR 重试, 可绕过反盗链。
+    // data 内含 method/requestHeaders 等原始请求信息, POST 逻辑天然保留。
+    catDownload(data);
     return false;
   });
   // 调用
@@ -620,21 +607,9 @@ $('#DownFile').click(function () {
 
     index++;
     setTimeout(function () {
-      // PATCH: 批量下载同样先走浏览器下载并注册后台兜底
-      chrome.downloads.download({
-        url: data.url,
-        filename: data.downFileName,
-        ...(data.method == "POST" ? { method: "POST" } : {})
-      }, function (id) {
-        if (id) {
-          downData[id] = data;
-          chrome.storage.local.set({ ["bgDown_" + id]: {
-            requestId: data.requestId || "",
-            url: data.url,
-            pageUrl: data.webUrl || data.pageUrl || ""
-          } });
-        }
-      });
+      // PATCH: 批量下载同样直接走猫抓下载器(见 #download 处说明), 避免假200垃圾下载框
+      // G.downActive 已在上方置为 true, 下载器以后台标签页运行
+      catDownload(data);
     }, index * 100);
   };
 });
