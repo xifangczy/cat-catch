@@ -15,6 +15,7 @@ node tests/run.js resume     # 只跑文件名里带 resume 的
 | `cases/drm-manifest.js` | 没有 pssh 的 DRM 清单、页面里用 EME 播放的媒体，要标出不能下载 |
 | `cases/signed-url.js` | 带有效期和签名的切片地址；签名变了之后接着上次的进度下载 |
 | `cases/service-worker.js` | Service Worker 发起的请求归到正确的标签 |
+| `cases/filename.js` | 附件名或网址里的百分号不影响资源识别，正常编码的文件名仍能解码 |
 | `cases/stream-save.js` | 边下边存：多线程乱序完成时按顺序写入，边下边写 |
 | `cases/resume.js` | 下载到一半结束浏览器进程，重启后只下载剩下的切片 |
 
