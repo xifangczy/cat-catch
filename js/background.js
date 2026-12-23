@@ -190,7 +190,7 @@ function findMedia(data, isRegex = false, filter = false, timer = false) {
         if (!filter && data.header?.attachment != undefined) {
             const res = data.header.attachment.match(reFilename);
             if (res && res[1]) {
-                [name, ext] = fileNameParse(decodeURIComponent(res[1]));
+                [name, ext] = fileNameParse(tryDecodeFileName(res[1], decodeURIComponent));
                 filter = CheckExtension(ext, 0);
                 if (filter == "break") { return; }
             }
@@ -956,13 +956,17 @@ function CheckType(dataType, dataSize) {
 function plainText(text) {
     return typeof text == "string" ? text.replace(/[<>"'&]/g, "") : text;
 }
+// 文件名里的 % 可能是普通字符 解码失败时保留原名继续检查后缀
+function tryDecodeFileName(name, decode) {
+    try { return decode(name); } catch (e) { return name; }
+}
 /**
  * 获取文件名及扩展名
  * @param {String} pathname 
  * @returns {Array}
  */
 function fileNameParse(pathname) {
-    let fileName = decodeURI(pathname.split("/").pop());
+    let fileName = tryDecodeFileName(pathname.split("/").pop(), decodeURI);
     let ext = fileName.split(".");
     ext = ext.length == 1 ? undefined : plainText(ext.pop().toLowerCase());
     return [fileName, ext ? ext : undefined];
