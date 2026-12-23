@@ -11,6 +11,7 @@ node tests/run.js resume     # 只跑文件名里带 resume 的
 
 | 文件 | 内容 |
 | --- | --- |
+| `cases/heartbeat.js` | 心跳连接失败时的退避重试、后台恢复和扩展上下文失效 |
 | `cases/multi-video.js` | 一个页面多个视频时，浮窗里的资源和视频的对应关系 |
 | `cases/drm-manifest.js` | 没有 pssh 的 DRM 清单、页面里用 EME 播放的媒体，要标出不能下载 |
 | `cases/signed-url.js` | 带有效期和签名的切片地址；签名变了之后接着上次的进度下载 |

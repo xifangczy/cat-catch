@@ -200,12 +200,33 @@
     });
 
     // Heart Beat
-    var Port;
+    let heartBeatRetryDelay = 1000;
+    let heartBeatRetryTimer;
+    function retryHeartBeat() {
+        if (heartBeatRetryTimer !== undefined || !chrome.runtime?.id) { return; }
+        heartBeatRetryTimer = setTimeout(function () {
+            heartBeatRetryTimer = undefined;
+            connect();
+        }, heartBeatRetryDelay);
+        heartBeatRetryDelay = Math.min(heartBeatRetryDelay * 2, 30000);
+    }
     function connect() {
-        Port = chrome.runtime.connect(chrome.runtime.id, { name: "HeartBeat" });
-        Port.postMessage("HeartBeat");
-        Port.onMessage.addListener(function (message, Port) { return true; });
-        Port.onDisconnect.addListener(connect);
+        if (!chrome.runtime?.id) { return; }
+        try {
+            const port = chrome.runtime.connect(chrome.runtime.id, { name: "HeartBeat" });
+            port.onMessage.addListener(function (message) {
+                if (message === "HeartBeat") { heartBeatRetryDelay = 1000; }
+            });
+            port.onDisconnect.addListener(function () {
+                if (!chrome.runtime?.id) { return; }
+                // 读取断开原因，避免连接失败时产生未处理的错误提示。
+                void chrome.runtime.lastError;
+                retryHeartBeat();
+            });
+            port.postMessage("HeartBeat");
+        } catch (error) {
+            retryHeartBeat();
+        }
     }
     connect();
 
