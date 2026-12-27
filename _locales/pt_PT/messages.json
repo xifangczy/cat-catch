@@ -1,0 +1,1095 @@
+{
+  "catCatch": {
+    "message": "cat-catch"
+  },
+  "description": {
+    "message": "Ferramenta de deteção de multimédia na web"
+  },
+  "confirm": {
+    "message": "Confirmar"
+  },
+  "currentPage": {
+    "message": "Página atual"
+  },
+  "otherPage": {
+    "message": "Outras páginas"
+  },
+  "otherFeatures": {
+    "message": "Outras funcionalidades"
+  },
+  "mediaControl": {
+    "message": "Controlo de multimédia"
+  },
+  "loadingData": {
+    "message": "A carregar dados..."
+  },
+  "selectWebpage": {
+    "message": "Página web:"
+  },
+  "selectMedia": {
+    "message": "Multimédia:"
+  },
+  "noMediaDetected": {
+    "message": "Não foram detetadas páginas web com multimédia"
+  },
+  "noControllableMediaDetected": {
+    "message": "Não foi detetada multimédia controlável"
+  },
+  "multiplier": {
+    "message": "Multiplicador:"
+  },
+  "speedPlayback": {
+    "message": "Velocidade de reprodução"
+  },
+  "play": {
+    "message": "Reproduzir"
+  },
+  "normalPlay": {
+    "message": "Reprodução normal"
+  },
+  "pictureInPicture": {
+    "message": "Imagem na imagem"
+  },
+  "fullscreen": {
+    "message": "Ecrã inteiro"
+  },
+  "screenshot": {
+    "message": "Captura de ecrã"
+  },
+  "loop": {
+    "message": "Repetir"
+  },
+  "mute": {
+    "message": "Sem som"
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "functionEntry": {
+    "message": "Ferramentas"
+  },
+  "downloader": {
+    "message": "Transferidor"
+  },
+  "parser": {
+    "message": "Analisador"
+  },
+  "m3u8Parser": {
+    "message": "Analisador M3U8"
+  },
+  "mpdParser": {
+    "message": "Analisador MPD"
+  },
+  "jsonFormatter": {
+    "message": "Formatador JSON"
+  },
+  "expandAll": {
+    "message": "Expandir tudo"
+  },
+  "expandPlayable": {
+    "message": "Expandir reproduzíveis"
+  },
+  "expandSelected": {
+    "message": "Expandir selecionados"
+  },
+  "collapseAll": {
+    "message": "Fechar tudo"
+  },
+  "videoRecording": {
+    "message": "Gravação de vídeo"
+  },
+  "closeRecording": {
+    "message": "Fechar gravação"
+  },
+  "recordWebRTC": {
+    "message": "Gravar WebRTC"
+  },
+  "screenCapture": {
+    "message": "Captura de ecrã"
+  },
+  "simulateMobile": {
+    "message": "Emular telemóvel"
+  },
+  "autoDownload": {
+    "message": "Transferência automática"
+  },
+  "onlineMerge": {
+    "message": "Juntar"
+  },
+  "download": {
+    "message": "Transferir"
+  },
+  "copy": {
+    "message": "Copiar"
+  },
+  "selectAll": {
+    "message": "Selecionar tudo"
+  },
+  "invertSelection": {
+    "message": "Inverter"
+  },
+  "filter": {
+    "message": "Filtrar"
+  },
+  "clear": {
+    "message": "Limpar"
+  },
+  "deepSearch": {
+    "message": "Pesquisar"
+  },
+  "umpDecode": {
+    "message": "Descodificar os fluxos multimédia do YouTube (UMP)"
+  },
+  "umpProgress": {
+    "message": "Recebidos $received$ de $total$ segmentos; aumenta à medida que a reprodução continua",
+    "placeholders": {
+      "received": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "closeSearch": {
+    "message": "Fechar pesquisa"
+  },
+  "cacheCapture": {
+    "message": "Capturar"
+  },
+  "closeCapture": {
+    "message": "Fechar captura"
+  },
+  "moreFeatures": {
+    "message": "Mais"
+  },
+  "pause": {
+    "message": "Pausa"
+  },
+  "settings": {
+    "message": "Definições"
+  },
+  "closeSimulation": {
+    "message": "Fechar emulação"
+  },
+  "closeDownload": {
+    "message": "Fechar transferência"
+  },
+  "enable": {
+    "message": "Ativar"
+  },
+  "disable": {
+    "message": "Desativar"
+  },
+  "noData": {
+    "message": "Nenhum peixe"
+  },
+  "regularFilterPlaceholder": {
+    "message": "Filtra os URLs dos recursos com uma expressão regular. Prime Enter para aplicar."
+  },
+  "option": {
+    "message": "Opções"
+  },
+  "titleOption": {
+    "message": "Opções do cat-catch"
+  },
+  "titleDownload": {
+    "message": "Transferência do cat-catch"
+  },
+  "titleM3U8": {
+    "message": "Analisador M3U8 do cat-catch"
+  },
+  "titleJson": {
+    "message": "Formatador JSON do cat-catch"
+  },
+  "titledash": {
+    "message": "Analisador DASH do cat-catch"
+  },
+  "suffix": {
+    "message": "Sufixo"
+  },
+  "suffixTip": {
+    "message": "Introduz um sufixo sem '.'. Introduz 0 para desativar o filtro de tamanho."
+  },
+  "extensionName": {
+    "message": "Extensão do ficheiro"
+  },
+  "filterSize": {
+    "message": "Filtro de tamanho"
+  },
+  "delete": {
+    "message": "Eliminar"
+  },
+  "addSuffix": {
+    "message": "Adicionar sufixo"
+  },
+  "extension": {
+    "message": "Extensão"
+  },
+  "disableAll": {
+    "message": "Desativar tudo"
+  },
+  "enableAll": {
+    "message": "Ativar tudo"
+  },
+  "type": {
+    "message": "Tipo"
+  },
+  "addType": {
+    "message": "Adicionar tipo"
+  },
+  "typeTip": {
+    "message": "Introduz um Content-Type válido. Introduz 0 para desativar o filtro de tamanho."
+  },
+  "addTypeError": {
+    "message": "Formato de tipo de captura inválido. Verifica o que introduziste."
+  },
+  "regexMatch": {
+    "message": "Correspondência regex"
+  },
+  "blockResource": {
+    "message": "Bloquear recurso"
+  },
+  "alert": {
+    "message": "Alerta"
+  },
+  "regexExpression": {
+    "message": "Expressão regex"
+  },
+  "addRegex": {
+    "message": "Adicionar regex"
+  },
+  "regexTest": {
+    "message": "Testar regex"
+  },
+  "regex": {
+    "message": "Regex"
+  },
+  "flag": {
+    "message": "Flag"
+  },
+  "result": {
+    "message": "Resultado"
+  },
+  "match": {
+    "message": "Corresponde"
+  },
+  "noMatch": {
+    "message": "Não corresponde"
+  },
+  "blockResourceTip": {
+    "message": "Bloqueia os recursos que não queres que apareçam"
+  },
+  "flagTip": {
+    "message": "i: ignorar maiúsculas e minúsculas, g: pesquisa global. Também pode ficar em branco"
+  },
+  "regexSuffixTip": {
+    "message": "Atribui um sufixo ao URL obtido. Pode ficar em branco e a extensão do ficheiro é detetada automaticamente (muitos ficheiros não têm sufixo)"
+  },
+  "regexTip": {
+    "message": "As expressões regulares gastam muitos recursos. Usa-as só quando for necessário."
+  },
+  "copyTip": {
+    "message": "Personaliza o conteúdo copiado para a área de transferência, para usar com aplicações de terceiros."
+  },
+  "replaceKeywordList": {
+    "message": "Lista de palavras-chave de substituição"
+  },
+  "otherFiles": {
+    "message": "Outros ficheiros"
+  },
+  "resetCopySettings": {
+    "message": "Repor as definições de cópia"
+  },
+  "autoSetRefererCookieParams": {
+    "message": "Definir automaticamente os parâmetros Referer e Cookie"
+  },
+  "secretKey": {
+    "message": "Chave secreta"
+  },
+  "address": {
+    "message": "Endereço"
+  },
+  "documentation": {
+    "message": "Documentação"
+  },
+  "aria2Tip": {
+    "message": "Uma excelente ferramenta de transferências. Consulta a documentação para saberes como usar."
+  },
+  "m3u8DLTips": {
+    "message": "Uma excelente ferramenta de terceiros para transferir streams M3U8 e MPD. Consulta a documentação para saberes como usar."
+  },
+  "invoke": {
+    "message": "Invocar"
+  },
+  "parameter": {
+    "message": "Parâmetro"
+  },
+  "parameterSetting": {
+    "message": "Definições de parâmetros"
+  },
+  "test": {
+    "message": "Testar"
+  },
+  "replaceTags": {
+    "message": "Etiquetas de substituição"
+  },
+  "customSaveFileName": {
+    "message": "Nome personalizado do ficheiro guardado"
+  },
+  "userAgentTip": {
+    "message": "Por predefinição, usa o User-Agent do navegador atual."
+  },
+  "alwaysDisableCatCatcher": {
+    "message": "Nunca ativar o transferidor do cat-catch"
+  },
+  "autoClosePageAfterDownload": {
+    "message": "Fechar a página automaticamente após a transferência"
+  },
+  "openDownloaderPageInBackground": {
+    "message": "Abrir a página do transferidor em segundo plano"
+  },
+  "downloaderTip": {
+    "message": "Se a transferência do recurso falhar, ativa automaticamente o transferidor para tentar novamente."
+  },
+  "autoDownM3u8Tip": {
+    "message": "Clica em Transferir para juntar e transferir de imediato com o analisador M3U8."
+  },
+  "otherSettings": {
+    "message": "Outras definições"
+  },
+  "resetOtherSettings": {
+    "message": "Repor outras definições"
+  },
+  "previewMode": {
+    "message": "Usar um protocolo personalizado para abrir as pré-visualizações de vídeo num leitor local."
+  },
+  "previewModePlaceholder": {
+    "message": "Deixa em branco para desativar. Por predefinição, as pré-visualizações abrem na janela pop-up."
+  },
+  "preview": {
+    "message": "Pré-visualizar"
+  },
+  "customFilenameOption": {
+    "message": "Usar um nome personalizado para guardar o ficheiro (por predefinição, é o título da página web)"
+  },
+  "saveAsOption": {
+    "message": "Escolher a pasta onde guardar depois de transferir"
+  },
+  "iconOption": {
+    "message": "Mostrar o ícone do site"
+  },
+  "clearOption": {
+    "message": "Limpar os dados capturados ao atualizar ou navegar"
+  },
+  "doNotClear": {
+    "message": "Não limpar"
+  },
+  "normalClear": {
+    "message": "Limpeza normal"
+  },
+  "moreFrequent": {
+    "message": "Mais frequente"
+  },
+  "dopreview": {
+    "message": "pré-visualizar"
+  },
+  "dopopup": {
+    "message": "pop-up"
+  },
+  "winpreview": {
+    "message": "pré-visualizar em janela"
+  },
+  "winpopup": {
+    "message": "pop-up em janela"
+  },
+  "excludeDuplicateResources": {
+    "message": "Excluir recursos duplicados (muitos recursos gastam muito CPU)"
+  },
+  "customCSS": {
+    "message": "CSS personalizado"
+  },
+  "MQTT": {
+    "message": "MQTT"
+  },
+  "mqttBroker": {
+    "message": "Endereço do broker"
+  },
+  "mqttPath": {
+    "message": "Caminho"
+  },
+  "mqttProtocol": {
+    "message": "Protocolo"
+  },
+  "mqttClientId": {
+    "message": "ID do cliente"
+  },
+  "mqttTitleLength": {
+    "message": "Comprimento máximo do título"
+  },
+  "mqttUsername": {
+    "message": "Nome de utilizador"
+  },
+  "mqttPassword": {
+    "message": "Palavra-passe"
+  },
+  "mqttTopic": {
+    "message": "Tópico"
+  },
+  "mqttQos": {
+    "message": "Nível de QoS"
+  },
+  "mqttQos0": {
+    "message": "0 (no máximo uma vez)"
+  },
+  "mqttQos1": {
+    "message": "1 (pelo menos uma vez)"
+  },
+  "mqttQos2": {
+    "message": "2 (exatamente uma vez)"
+  },
+  "mqttDataFormat": {
+    "message": "Formato dos dados"
+  },
+  "mqttDataFormatHelp": {
+    "message": "{\"url\": \"$${url}\", \"title\": \"$${title}\", \"type\": \"$${type}\", \"ext\": \"$${ext}\", \"timestamp\": \"$${timestamp}\"}"
+  },
+  "mqttDataFormatVars": {
+    "message": "Variáveis disponíveis"
+  },
+  "mqttDataFormatDefault": {
+    "message": "Deixa em branco para usar o formato JSON predefinido"
+  },
+  "mqttProtocolWss": {
+    "message": "WSS (seguro)"
+  },
+  "mqttProtocolWs": {
+    "message": "WS (não seguro)"
+  },
+  "mqttTitleLengthHelp": {
+    "message": "Comprimento máximo do título enviado nas mensagens MQTT"
+  },
+  "mqttBrokerHelp": {
+    "message": "Nome do anfitrião ou endereço IP do broker MQTT"
+  },
+  "mqttPathHelp": {
+    "message": "Caminho do WebSocket (normalmente /mqtt ou /ws)"
+  },
+  "mqttClientIdHelp": {
+    "message": "Identificador único do cliente para esta ligação"
+  },
+  "mqttTopicHelp": {
+    "message": "Tópico MQTT onde publicar as mensagens"
+  },
+  "mqttQosHelp": {
+    "message": "Nível de qualidade de serviço (0 = no máximo uma vez, 1 = pelo menos uma vez, 2 = exatamente uma vez)"
+  },
+  "mqttCredentialsHelp": {
+    "message": "Deixa o nome de utilizador e a palavra-passe em branco se não forem necessários"
+  },
+  "operation": {
+    "message": "Operações"
+  },
+  "exportSettings": {
+    "message": "Exportar definições"
+  },
+  "importConfiguration": {
+    "message": "Importar configuração"
+  },
+  "clearCapturedData": {
+    "message": "Limpar os dados capturados"
+  },
+  "resetSettings": {
+    "message": "Repor definições"
+  },
+  "resetAllSettings": {
+    "message": "Repor todas as definições"
+  },
+  "restartExtension": {
+    "message": "Reiniciar a extensão"
+  },
+  "about": {
+    "message": "Acerca de"
+  },
+  "confirmReset": {
+    "message": "Tens a certeza de que queres repor?"
+  },
+  "invokeProtocolTemplate": {
+    "message": "Modelo de protocolo de invocação"
+  },
+  "customVLCProtocol": {
+    "message": "Protocolo VLC personalizado"
+  },
+  "systemShare": {
+    "message": "Partilha do sistema"
+  },
+  "default": {
+    "message": "Predefinição"
+  },
+  "goBack": {
+    "message": "Voltar"
+  },
+  "openDir": {
+    "message": "Abrir pasta"
+  },
+  "downloadDir": {
+    "message": "Pasta de transferências"
+  },
+  "sendFfmpeg": {
+    "message": "Enviar para o FFmpeg online"
+  },
+  "autoCloserDownload": {
+    "message": "Fechar a página automaticamente após a transferência"
+  },
+  "openInBgDownload": {
+    "message": "Abrir a página do transferidor em segundo plano"
+  },
+  "m3u8Placeholder": {
+    "message": "Introduz um URL M3U8, conteúdo M3U8, uma lista de segmentos ou uma etiqueta $${range}"
+  },
+  "m3u8Url": {
+    "message": "URL do M3U8"
+  },
+  "nextLevel": {
+    "message": "Nível seguinte"
+  },
+  "nextLevelTip": {
+    "message": "Este ficheiro M3U8 contém vários ficheiros M3U8 aninhados."
+  },
+  "multipleAudios": {
+    "message": "Faixas de áudio"
+  },
+  "multipleAudiosTip": {
+    "message": "Este ficheiro M3U8 contém várias faixas de áudio."
+  },
+  "multipleSubtitles": {
+    "message": "Faixas de legendas"
+  },
+  "multipleSubtitlesTip": {
+    "message": "Este ficheiro M3U8 contém várias faixas de legendas."
+  },
+  "possibleKey": {
+    "message": "Possível chave encontrada"
+  },
+  "loading": {
+    "message": "A carregar..."
+  },
+  "waitDownload": {
+    "message": "A aguardar a transferência..."
+  },
+  "downloadSegmentList": {
+    "message": "Lista de transferência"
+  },
+  "originalM3u8": {
+    "message": "M3U8 original"
+  },
+  "localM3u8": {
+    "message": "M3U8 local"
+  },
+  "segmentList": {
+    "message": "Segmentos"
+  },
+  "downloadProgress": {
+    "message": "Progresso da transferência"
+  },
+  "getParameters": {
+    "message": "Parâmetros da consulta"
+  },
+  "restoreGetParameters": {
+    "message": "Restaurar os parâmetros da consulta"
+  },
+  "requestHeaders": {
+    "message": "Cabeçalhos do pedido"
+  },
+  "setRequestHeaders": {
+    "message": "Definir os cabeçalhos do pedido."
+  },
+  "invokeM3u8DL": {
+    "message": "Invocar o M3U8DL"
+  },
+  "copyCommand": {
+    "message": "Copiar comando"
+  },
+  "previewCommand": {
+    "message": "Pré-visualizar comando"
+  },
+  "addSettingParameters": {
+    "message": "Adicionar os parâmetros configurados"
+  },
+  "customKeyPlaceholder": {
+    "message": "Introduz uma chave personalizada em hexadecimal ou Base64, ou o URL da chave."
+  },
+  "uploadKey": {
+    "message": "Carregar chave"
+  },
+  "downloadThreads": {
+    "message": "Threads"
+  },
+  "ffmpegTranscoding": {
+    "message": "Transcodificar com FFmpeg"
+  },
+  "mp4Format": {
+    "message": "MP4"
+  },
+  "downloadWhileSaving": {
+    "message": "Transferência em streaming"
+  },
+  "audioOnly": {
+    "message": "Só áudio"
+  },
+  "saveAs": {
+    "message": "Guardar como"
+  },
+  "skipDecryption": {
+    "message": "Saltar a desencriptação"
+  },
+  "newDownloader": {
+    "message": "Novo transferidor"
+  },
+  "downloadRange": {
+    "message": "Intervalo a transferir"
+  },
+  "recordLive": {
+    "message": "Gravar"
+  },
+  "mergeDownloads": {
+    "message": "Juntar e transferir"
+  },
+  "redownloadFailedItems": {
+    "message": "Voltar a transferir os itens que falharam"
+  },
+  "downloadExistingData": {
+    "message": "Transferir os dados existentes"
+  },
+  "stopDownload": {
+    "message": "Parar a transferência"
+  },
+  "start": {
+    "message": "Início"
+  },
+  "end": {
+    "message": "Fim"
+  },
+  "resolution": {
+    "message": "Resolução"
+  },
+  "duration": {
+    "message": "Duração"
+  },
+  "bitrate": {
+    "message": "Taxa de bits"
+  },
+  "ADTSerror": {
+    "message": "Não foi possível encontrar o cabeçalho ADTS. Pode ser um recurso encriptado com AES-128-ECB, cuja desencriptação ainda não é suportada. Usa um programa de terceiros para juntar os ficheiros."
+  },
+  "m3u8Error": {
+    "message": "Não foi possível analisar ou reproduzir o ficheiro M3U8. Consulta a consola para mais detalhes."
+  },
+  "noAudio": {
+    "message": "Sem áudio"
+  },
+  "noVideo": {
+    "message": "Sem vídeo"
+  },
+  "hevcTip": {
+    "message": "Os segmentos HEVC/H.265 só são suportados através da transcodificação com o FFmpeg online."
+  },
+  "hevcPreviewTip": {
+    "message": "Os ficheiros de fragmentos codificados em HEVC/H.265 não podem ser pré-visualizados."
+  },
+  "m3u8Info": {
+    "message": "Total: $num$ ficheiros; duração: $time$.",
+    "placeholders": {
+      "num": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "encryptedHLS": {
+    "message": "HLS encriptado"
+  },
+  "encryptedSAMPLE": {
+    "message": "De momento, não é possível processar recursos encriptados com SAMPLE-AES-CTR."
+  },
+  "liveHLS": {
+    "message": "HLS em direto"
+  },
+  "keyAddress": {
+    "message": "Endereço da chave"
+  },
+  "key": {
+    "message": "Chave"
+  },
+  "encryptionAlgorithm": {
+    "message": "Método de encriptação"
+  },
+  "keyDownloadFailed": {
+    "message": "A transferência da chave falhou"
+  },
+  "savePrompt": {
+    "message": "Guardado no disco. Vê as transferências do navegador."
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "blobM3u8DLError": {
+    "message": "O M3U8DL não consegue transferir URLs Blob."
+  },
+  "M3U8DLparameterLong": {
+    "message": "Os parâmetros são demasiado longos. Copia-os manualmente para o M3U8DL."
+  },
+  "runningCannotChangeSettings": {
+    "message": "Não é possível alterar as definições durante a execução"
+  },
+  "streamSaverTip": {
+    "message": "A transferência em streaming não suporta a conversão com o FFmpeg online, novas tentativas dos segmentos que falharam nem Guardar como."
+  },
+  "stopRecording": {
+    "message": "Parar a gravação"
+  },
+  "waitingForLiveData": {
+    "message": "A aguardar dados em direto"
+  },
+  "sNumError": {
+    "message": "Erro no número de série"
+  },
+  "startGTend": {
+    "message": "O número inicial não pode ser maior do que o número final"
+  },
+  "sNumMax": {
+    "message": "O número de série não pode ser superior a $num$",
+    "placeholders": {
+      "num": {
+        "content": "$1"
+      }
+    }
+  },
+  "incorrectKey": {
+    "message": "Chave incorreta"
+  },
+  "addParameters": {
+    "message": "Adicionar parâmetros"
+  },
+  "decryptionError": {
+    "message": "Erro de desencriptação"
+  },
+  "downloadFailed": {
+    "message": "A transferência falhou"
+  },
+  "retryDownload": {
+    "message": "Tentar transferir novamente"
+  },
+  "recordingDuration": {
+    "message": "Duração da gravação"
+  },
+  "downloaded": {
+    "message": "Transferido"
+  },
+  "downloadedVideoLength": {
+    "message": "Duração do vídeo transferido"
+  },
+  "downloadComplete": {
+    "message": "Transferência concluída"
+  },
+  "retryingDownload": {
+    "message": "A tentar transferir novamente"
+  },
+  "merging": {
+    "message": "A juntar"
+  },
+  "fileTooLarge": {
+    "message": "O ficheiro é maior do que $size$ e não pode ser processado pelo FFmpeg online. Em vez disso, está a ser transferido o ficheiro junto; aguarda, porque isto pode demorar algum tempo.",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "fileTooLargeStream": {
+    "message": "O ficheiro é maior do que $size$. Ativar a transferência em streaming?",
+    "placeholders": {
+      "size": {
+        "content": "$1"
+      }
+    }
+  },
+  "formatConversionError": {
+    "message": "A conversão de formato falhou. Desativa a conversão para MP4 e transfere novamente."
+  },
+  "streamOnbeforeunload": {
+    "message": "Está a decorrer uma transferência em streaming. Se fechares esta página, a transferência para."
+  },
+  "fileLoading": {
+    "message": "A carregar o ficheiro"
+  },
+  "expandAllNodes": {
+    "message": "Expandir todos os nós JSON"
+  },
+  "collapseAllNodes": {
+    "message": "Fechar todos os nós JSON"
+  },
+  "fileRetrievalFailed": {
+    "message": "Não foi possível obter o ficheiro"
+  },
+  "selectVideo": {
+    "message": "Selecionar vídeo"
+  },
+  "extractSlices": {
+    "message": "Extrair segmentos"
+  },
+  "convertToM3U8": {
+    "message": "Analisar como M3U8"
+  },
+  "selectAudio": {
+    "message": "Selecionar áudio"
+  },
+  "audio": {
+    "message": "Áudio"
+  },
+  "video": {
+    "message": "Vídeo"
+  },
+  "DRMerror": {
+    "message": "Esta multimédia está protegida por DRM. Usa uma ferramenta de terceiros para a transferir."
+  },
+  "regexTitle": {
+    "message": "Encontrado por uma expressão regular ou pela pesquisa profunda"
+  },
+  "downloadWithRequestHeader": {
+    "message": "Transferir com cabeçalhos de pedido personalizados"
+  },
+  "m3u8Playlist": {
+    "message": "Lista de reprodução M3U8"
+  },
+  "copiedToClipboard": {
+    "message": "Copiado para a área de transferência"
+  },
+  "hasSent": {
+    "message": "Enviado"
+  },
+  "sendFailed": {
+    "message": "O envio falhou"
+  },
+  "confirmDownload": {
+    "message": "Transferir todos os $num$ ficheiros?",
+    "placeholders": {
+      "num": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmLoading": {
+    "message": "Há $num$ recursos no total. Queres cancelar o carregamento?",
+    "placeholders": {
+      "num": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForMedia": {
+    "message": "A aguardar os ficheiros multimédia... Não feches esta página."
+  },
+  "exit": {
+    "message": "Sair"
+  },
+  "unknownSize": {
+    "message": "Tamanho desconhecido"
+  },
+  "saving": {
+    "message": "A guardar"
+  },
+  "saveFailed": {
+    "message": "Não foi possível guardar"
+  },
+  "badgeNumber": {
+    "message": "Mostrar o número no ícone"
+  },
+  "viewSlices": {
+    "message": "Ver todos os segmentos e o progresso da transferência"
+  },
+  "send2local": {
+    "message": "Enviar dados"
+  },
+  "send2MQTT": {
+    "message": "Enviar para MQTT"
+  },
+  "sendingToMQTT": {
+    "message": "A enviar para o servidor MQTT..."
+  },
+  "connectingToMQTT": {
+    "message": "A ligar ao servidor MQTT..."
+  },
+  "sendingMessageToMQTT": {
+    "message": "A enviar a mensagem para o servidor MQTT..."
+  },
+  "messageSentToMQTT": {
+    "message": "Mensagem enviada para o servidor MQTT"
+  },
+  "popup": {
+    "message": "Pop-up"
+  },
+  "defaultPopup": {
+    "message": "Modo pop-up predefinido"
+  },
+  "invokeApp": {
+    "message": "Invocar aplicação"
+  },
+  "onlineServiceAddress": {
+    "message": "Endereço do serviço online"
+  },
+  "withinChina": {
+    "message": "China continental"
+  },
+  "dataFetchFailed": {
+    "message": "Não foi possível obter os dados"
+  },
+  "confirmParameters": {
+    "message": "Confirmar parâmetros"
+  },
+  "searchingForRealKey": {
+    "message": "A procurar a chave real"
+  },
+  "verifying": {
+    "message": "A verificar"
+  },
+  "realKeyNotFound": {
+    "message": "Chave real não encontrada"
+  },
+  "blockUrl": {
+    "message": "Bloquear URL"
+  },
+  "addUrl": {
+    "message": "Adicionar URL"
+  },
+  "wildcards": {
+    "message": "Carateres universais"
+  },
+  "blockUrlTips": {
+    "message": "Suporta os carateres universais * e ?"
+  },
+  "setWhiteList": {
+    "message": "Adicionar à lista de permitidos"
+  },
+  "autoSend": {
+    "message": "Envio automático"
+  },
+  "manualSend": {
+    "message": "Envio manual"
+  },
+  "requestMethod": {
+    "message": "Método do pedido"
+  },
+  "requestBody": {
+    "message": "Corpo do pedido"
+  },
+  "sort": {
+    "message": "Ordenar"
+  },
+  "asc": {
+    "message": "Crescente"
+  },
+  "desc": {
+    "message": "Decrescente"
+  },
+  "getTime": {
+    "message": "Hora da captura"
+  },
+  "fileSize": {
+    "message": "Tamanho do ficheiro"
+  },
+  "title": {
+    "message": "Título"
+  },
+  "noKeyIsRequired": {
+    "message": "Não é necessária nenhuma chave"
+  },
+  "estimateSize": {
+    "message": "Tamanho estimado"
+  },
+  "retryCount": {
+    "message": "Número de tentativas"
+  },
+  "useSidePanel": {
+    "message": "Usar o painel lateral"
+  },
+  "Script": {
+    "message": "Script"
+  },
+  "alwaysSearch": {
+    "message": "Ativar sempre a pesquisa profunda"
+  },
+  "sideurlprotocol": {
+    "message": "Protocolo de URL do m3u8dl"
+  },
+  "deleteDuplicateFilenames": {
+    "message": "Remover nomes de ficheiro duplicados"
+  },
+  "alertimport": {
+    "message": "Importação concluída"
+  },
+  "isBlockedSite": {
+    "message": "Este site exige que a extensão seja desativada"
+  },
+  "onlineFFmpeg": {
+    "message": "FFmpeg online"
+  },
+  "ffmpegIsNotReady": {
+    "message": "O FFmpeg online não está pronto. Tenta novamente mais tarde."
+  },
+  "iframeFFmpeg": {
+    "message": "Incorporar o FFmpeg online num iframe"
+  },
+  "send2localTips": {
+    "message": "Juntar os dados antes de enviar? Clica em 'OK' para juntar ou em 'Cancelar' para enviar em separado."
+  },
+  "removeFailedPreviewFiles": {
+    "message": "Remover os ficheiros que não podem ser pré-visualizados"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "contextMenus": {
+    "message": "Menu do botão direito"
+  },
+  "dataPreprocessing": {
+    "message": "Pré-processamento de dados"
+  },
+  "reverse": {
+    "message": "Ordem inversa"
+  },
+  "hideDownloadedSegments": {
+    "message": "Ocultar os segmentos transferidos"
+  },
+  "showGroup": {
+    "message": "Mostrar grupo"
+  },
+  "groupTime": {
+    "message": "Hora do grupo"
+  },
+  "fileName": {
+    "message": "Nome do ficheiro"
+  },
+  "videoFloat": {
+    "message": "Mostrar um painel de transferência junto aos vídeos"
+  },
+  "videoFloatOther": {
+    "message": "Outros recursos nesta página"
+  },
+  "videoFloatDownloadStarted": {
+    "message": "Transferência iniciada"
+  },
+  "videoFloatLimit": {
+    "message": "A mostrar $show$ de $total$ recursos",
+    "placeholders": {
+      "show": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  }
+}
